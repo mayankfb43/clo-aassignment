@@ -1,0 +1,33 @@
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-left-data {
+    text-align: left;
+}
+
+.item-creator-name {
+    font-weight: bold;
+}
+
+.item-price {
+    display: flex;
+    align-items: flex-start;
+}
+
+.card-image {
+  width: 100%;      /* fill the width of the grid item */
+  height: 250px;    /* set a fixed height or use auto for flexible */
+}
+
+.card-image::after {
+    content: url("https://img.icons8.com/ios-filled/50/FFFFFF/search--v1.png");
+}

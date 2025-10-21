@@ -1,0 +1,19 @@
+.search-bar {
+    margin-bottom: 2rem;
+    background-color: black;
+    color: white;
+    height: 35px;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    outline: 0;
+    width: 100%;
+    padding-left: 1rem;
+}
+
+.search-wrapper {
+    /* at most 1096px, but shrink when parent/viewport is smaller */
+    margin: 0 auto; /* center when narrower than viewport */
+    box-sizing: border-box;
+    margin-top: 2rem;
+}
+
